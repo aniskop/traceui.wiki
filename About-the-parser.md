@@ -2,8 +2,10 @@ traceUI uses its own parser and lexer &ndash; no frameworks like ANTLR or other 
 
 `TraceParser` and `TraceLexer` classes are the heart of traceUI. `TraceLexer` provides API for reading the trace file. `TraceParser` combines the tokens being read into entry object. Shortly parser's logic is described like this:
 
-> `TraceParser` uses `TraceLexer` to tokenize and navigate the trace file.<br/>
-> `TraceParser` loops through the trace file line by line until the end, detecting _entries_ on its way and raising _events_ on detection.
+<span style="border:solid">
+`TraceParser` uses `TraceLexer` to tokenize and navigate the trace file.<br/>
+`TraceParser` loops through the trace file line by line until the end, detecting _entries_ on its way and raising _events_ on detection.
+</span>
 
 # Entries
 
