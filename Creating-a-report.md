@@ -5,8 +5,12 @@ Basically, report is a parser listener. It listens to its events and handles the
 * automatically registers them, when an instance of report is created,
 * provides event for monitoring report generation progress.
 
+To create a report, that translates data to some format:
+1. Extend `AbstractReport` class.
+2. Implement parser event handlers.
+3. Implement `Generate` method.
 
-To create a report, that translates data to some format, firstly, extend `AbstractReport` class and implement a constructor, that accepts at least 2 arguments: the parser and report settings.
+When extending `AbstractReport` class, implement a constructor, that accepts at least 2 arguments: the parser and report settings.
 
 ```csharp
 public class TextReport : AbstractReport
